@@ -1,0 +1,66 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center mb-4">📊 Super Market Dashboard</h2>
+
+    <div class="row g-4">
+        <!-- Products -->
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-3 text-center">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Products</h5>
+                    <h2 class="fw-bold text-primary">@ViewBag.TotalProducts</h2>
+                    <a asp-controller="Products" asp-action="Index" class="btn btn-outline-primary btn-sm mt-2">View Products</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-3 text-center">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Categories</h5>
+                    <h2 class="fw-bold text-success">@ViewBag.TotalCategories</h2>
+                    <a asp-controller="Categories" asp-action="Index" class="btn btn-outline-success btn-sm mt-2">View Categories</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Suppliers -->
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-3 text-center">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Suppliers</h5>
+                    <h2 class="fw-bold text-warning">@ViewBag.TotalSuppliers</h2>
+                    <a asp-controller="Suppliers" asp-action="Index" class="btn btn-outline-warning btn-sm mt-2">View Suppliers</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Customers -->
+        <div class="col-md-3">
+            <div class="card shadow-sm border-0 rounded-3 text-center">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Customers</h5>
+                    <h2 class="fw-bold text-info">@ViewBag.TotalCustomers</h2>
+                    <a asp-controller="Customers" asp-action="Index" class="btn btn-outline-info btn-sm mt-2">View Customers</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <!-- Orders -->
+        <div class="col-md-6 mx-auto">
+            <div class="card shadow-sm border-0 rounded-3 text-center">
+                <div class="card-body">
+                    <h5 class="card-title text-muted">Total Orders</h5>
+                    <h2 class="fw-bold text-danger">@ViewBag.TotalOrders</h2>
+                    <a asp-controller="Orders" asp-action="Index" class="btn btn-outline-danger btn-sm mt-2">View Orders</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
